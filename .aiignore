@@ -1,0 +1,74 @@
+# Dependencies and Build Artifacts
+node_modules/
+.next/
+out/
+build/
+dist/
+target/
+vendor/
+bin/
+
+# Package Lock files (optional to ignore, but often large for AI context)
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+go.sum
+
+# Binary files
+*.exe
+*.dll
+*.so
+*.dylib
+*.o
+*.obj
+*.a
+*.lib
+*.bin
+
+# Images and Media
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.svg
+*.ico
+*.mp4
+*.webm
+*.ogg
+*.mp3
+*.wav
+*.flac
+*.aac
+
+# Archives
+*.zip
+*.tar
+*.gz
+*.rar
+*.7z
+
+# Cache and temporary files
+.cache/
+.npm/
+.pnpm-store/
+.tsbuildinfo
+*.log
+*.tmp
+*.bak
+
+# Environment and Secrets
+.env*
+*.pem
+*.key
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Mobile project files (often large and binary)
+frontend/android/
+frontend/ios/
+frontend/capacitor.config.ts
+frontend/next.config.ts
